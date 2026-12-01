@@ -5,7 +5,7 @@
 Interactive Streamlit + Plotly dashboard built for **BIDM Section 5 – Assignment 3**.
 Analyzes Egyptian retail sales (Jan 2024 – Mar 2026) across **Branch × Category × Channel × Time**.
 
-🔗 **Live app:** `https://bidm-bi-app-fu2zdexilvisezoriy9n3r.streamlit.app/`
+🔗 **Live app:** https://bidm-bi-app-fu2zdexilvisezoriy9n3r.streamlit.app/
 
 ![Dashboard screenshot](screenshot.png) 
 ## Features

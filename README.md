@@ -7,7 +7,7 @@ Analyzes Egyptian retail sales (Jan 2024 – Mar 2026) across **Branch × Catego
 
 🔗 **Live app:** https://bidm-bi-app-mohamed-hesham.streamlit.app/
 
-![Dashboard screenshot](screenshot.png) 
+![Dashboard screenshot](Screenshot.png) 
 ## Features
 - **4 sidebar filters** (date range, branch, category, channel) with empty-state warnings
 - **5 KPI cards** with period-over-period deltas and a 24% margin target

@@ -1,5 +1,7 @@
 # 📊 Egypt Retail — Executive BI Dashboard
 
+**Author:** Mohamed Hesham Ahmed Mohamed
+
 Interactive Streamlit + Plotly dashboard built for **BIDM Section 5 – Assignment 3**.
 Analyzes Egyptian retail sales (Jan 2024 – Mar 2026) across **Branch × Category × Channel × Time**.
 
